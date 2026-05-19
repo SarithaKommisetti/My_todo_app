@@ -1,0 +1,33 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 400px;
+  margin: 20px auto;
+}
+
+input {
+  padding: 8px;
+  margin: 5px;
+  width: 70%;
+}
+
+button {
+  padding: 8px 10px;
+  cursor: pointer;
+  border:2px solid ;
+  background-color:lightseagreen;
+  color:white;
+
+}
+.del_button{
+  background-color:orangered;
+  height:30px;
+
+}
+.todo{
+  background-color: peachpuff;
+}
